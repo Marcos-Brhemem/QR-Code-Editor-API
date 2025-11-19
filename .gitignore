@@ -1,0 +1,54 @@
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+
+# ===== FASTAPI =====
+*.db
+instance/
+*.sqlite3
+
+# ===== ENVIRONMENT =====
+venv/
+env/
+.venv/
+ENV/
+
+# ===== EDITORS =====
+.vscode/
+.idea/
+
+# ===== LOGS =====
+*.log
+
+# ===== SYSTEM =====
+.DS_Store
+Thumbs.db
+
+# ===== SECURITY =====
+# Nunca subir arquivos sensíveis
+.env
+*.key
+*.pem
+*.crt
+
+# ===== PYTHON BUILD =====
+build/
+dist/
+*.egg-info/
+
+# ===== __pycache__ =====
+__pycache__/
+
+# ===== UPLOADED FILES =====
+uploads/
+generated_qrcodes/
+qrcodes/
+media/
+static/
+
+# ===== BYTECODE / CACHE =====
+pip-wheel-metadata/
